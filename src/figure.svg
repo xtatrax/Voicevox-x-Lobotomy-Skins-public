@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"><defs>
+<g id="Head" stroke="#292338" stroke-width="4.1" stroke-linejoin="round">
+      <path fill="#fffbf8" d="M125 30 C180 30 223 70 222 130 C221 184 183 226 122 226
+        C78 226 53 205 50 184 C49 165 36 154 36 128 C36 73 72 30 125 30Z"/>
+    </g>
+    <!-- Fitting model for the illustration only. This is not a clothing mod. -->
+    <g id="Uniform" stroke="#171424" stroke-width="4.8" stroke-linejoin="round">
+      <path d="M76 349 L82 435 H107 L114 373 L124 435 H149 L155 349Z" fill="#3e3c50"/>
+      <path d="M80 426 L109 426 L107 447 Q92 451 63 447 Q57 435 80 426 M124 426 L149 426 L151 447 Q133 450 108 447 Q102 437 124 426" fill="#282333"/>
+      <path d="M60 341 Q51 365 67 365 Q81 369 80 345 M155 340 Q151 365 166 364 Q182 363 177 341" fill="#fffbf8"/>
+      <path fill="#353145" d="M55 346 L63 298 Q65 273 97 269 L130 269 Q163 271 168 296 L180 346 L157 348 L160 373 Q120 385 73 374 L77 348Z"/>
+      <path fill="#d8e8fa" d="M85 270 L99 258 H129 L146 275 L115 360Z"/>
+      <path fill="#ffe7e2" d="M100 240 V264 L114 277 L128 264 V240Z"/>
+      <path fill="#b92e57" d="M103 283 L110 297 L104 335 L115 357 L126 336 L119 297 L126 282 L114 277Z"/>
+      <path fill="#fafcff" d="M98 258 L114 277 L98 292 L84 270Z M130 258 L114 277 L132 292 L145 270Z"/>
+      <path fill="#5b566e" d="M85 268 L115 362 L74 305 L86 298 L70 291Z M144 268 L115 362 L157 306 L145 298 L161 291Z"/>
+      <path fill="none" d="M78 318 L76 349 M152 318 L157 350"/>
+      <circle cx="116" cy="368" r="4.5" stroke-width="2.5" fill="#e7bc83"/>
+    </g>
+</defs></svg>

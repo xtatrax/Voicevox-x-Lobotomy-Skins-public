@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>職員スキン名簿 | VOICEVOX キャラクター・Lobotomy Corporation 非公式</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<div aria-hidden="true" class="defs">
+@@FIGURE@@
+<svg xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></symbol>
+<symbol id="document" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v6h5M9 12h6m-6 4h6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 5H4v15h15v-6M14 4h6v6M20 4 9 15"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path stroke-width="3" d="m5 12 5 5 9-10"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m12 2 10 5v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10M7 4.5l10 5"/></symbol>
+</defs></svg>
+</div>
+<header>
+  <div class="wrap head">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none"><path d="M3 11Q3 6 8 6H40Q45 6 45 11V37Q45 42 40 42H8Q3 42 3 37Z" fill="currentColor"/>
+      <circle cx="17" cy="20" r="5" fill="white"/><path d="M9 33a8 7 0 0 1 16 0z" fill="white"/><path d="M29 18H38M29 24H38M29 30H35" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="brand">
+      <h1>職員スキン名簿 <span>非公式</span></h1>
+      <div lang="en">VOICEVOX <b>×</b> Lobotomy Corporation</div>
+    </div>
+    <nav>
+      <button data-open="help"><svg class="ico"><use href="#book"/></svg>導入方法</button>
+      <button data-open="terms"><svg class="ico"><use href="#document"/></svg>利用条件</button>
+    </nav>
+  </div>
+</header>
+<noscript>プレビューと選択保存にはJavaScriptが必要です。収録内容は TERMS.md をご覧ください。</noscript>
+<main class="wrap">
+  <section class="catalog" aria-labelledby="roster-title">
+    <div class="tools">
+      <h2 id="roster-title">キャラクター <span id="count"></span></h2>
+      <label class="finder"><svg class="ico"><use href="#search"/></svg><input type="search" id="query" placeholder="名前・番号" aria-label="名前・読み・番号で検索"></label>
+      <div class="actions"><button id="all">全選択</button><span></span><button id="none">全解除</button></div>
+    </div>
+    <div id="grid"></div>
+    <div id="empty" hidden>一致するキャラクターがいません。<button id="reset">検索をクリア</button></div>
+    <div class="disclaimer">
+      <p>無償・非営利の二次創作です。前髪の原画の一部に生成AIを使用しています。音声は含みません。<button class="text" data-open="terms">全員のクレジットと利用条件</button></p>
+      <p>櫻歌ミコの素材を使用する方は必ず<a href="https://miko35.info/guidelines.html" target="_blank" rel="noopener noreferrer">公式ガイドライン</a>を遵守してください。<a href="https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule" target="_blank" rel="noopener noreferrer">満別花丸</a>の使用時は「満別花丸」のクレジットが必要です。</p>
+    </div>
+  </section>
+  <div id="dock">
+    <aside id="inspector" aria-label="プレビュー">
+      <div class="panel-head">
+        <h2>プレビュー</h2>
+        <div id="layout" class="switch" role="group" aria-label="表示範囲">
+          <button data-key="editor" aria-pressed="true">顔</button>
+          <button data-key="floor" aria-pressed="false">全身</button>
+        </div>
+        <button id="dismiss" aria-label="プレビューを閉じる"><svg class="ico"><use href="#close"/></svg></button>
+      </div>
+      <div class="stage">
+        <div id="portrait"></div>
+        <button id="prev" aria-label="前のキャラクター"><svg class="ico"><use href="#back"/></svg></button>
+        <button id="forward" aria-label="次のキャラクター"><svg class="ico"><use href="#next"/></svg></button>
+      </div>
+      <div class="panel-info">
+        <div class="profile" aria-live="polite"><span id="code"></span><h3 id="name"></h3></div>
+        <div class="switch" id="emotion" role="group" aria-label="表情">
+          <button data-key="normal" aria-pressed="true">通常</button>
+          <button data-key="battle" aria-pressed="false">戦闘</button>
+          <button data-key="panic" aria-pressed="false">パニック</button>
+          <button data-key="closed" aria-pressed="false">閉じ目</button>
+        </div>
+        <div class="details">
+          <a id="rule" target="_blank" rel="noopener noreferrer">公式規約<svg class="ico"><use href="#link"/></svg></a>
+          <button id="only"><svg class="ico"><use href="#download"/></svg>この子だけ保存</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer>
+  <div class="wrap bar">
+    <div class="summary"><svg class="ico"><use href="#box"/></svg><div><strong id="selection" aria-live="polite"></strong><div>非公式・無償配布・生成AI使用</div></div></div>
+    <div class="output">
+      <select id="format" aria-label="導入形式">
+        <option value="CustomData">CustomData 版</option>
+        <option value="ZZ-BaseMod">BaseMod 版（ZZ）</option>
+        <option value="BaseMod">BaseMod 版</option>
+      </select>
+      <button id="save"><svg class="ico"><use href="#download"/></svg>ZIPを保存</button>
+    </div>
+  </div>
+</footer>
+<dialog id="mobile" aria-label="プレビュー"></dialog>
+<dialog id="help" aria-labelledby="help-title">
+  <div class="dialog-title"><h2 id="help-title">導入方法</h2><button aria-label="閉じる" data-close><svg class="ico"><use href="#close"/></svg></button></div>
+  <div class="body">
+    <p>カードで見本を開き、右上のチェックで保存するキャラクターを選びます。検索しても選択は保持されます。「全選択」「全解除」は名簿全体に適用されます。</p>
+    <p>保存形式は画面下で選びます。「この子だけ保存」も同じ形式です。見本の表情にかかわらず、1人につき髪2枚・目3枚・眉3枚・口2枚の計10枚が入ります。</p>
+    <h3>形式と導入先</h3>
+    <p>通常は CustomData 版を選んでください。BaseMod 版の2種類はフォルダー名だけが異なります。ZZ は読み込み順を後ろに寄せるための名前で、番号の維持を保証するものではありません。</p>
+    <div id="paths"></div>
+    <h3>インストール</h3>
+    <div id="steps"></div>
+  </div>
+</dialog>
+<dialog id="terms" aria-labelledby="terms-title">
+  <div class="dialog-title"><h2 id="terms-title">利用条件とクレジット</h2><button aria-label="閉じる" data-close><svg class="ico"><use href="#close"/></svg></button></div>
+  <div class="body" id="rights"></div>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirm-title">
+  <div class="dialog-title"><h2 id="confirm-title">保存する内容</h2><button aria-label="閉じる" data-close><svg class="ico"><use href="#close"/></svg></button></div>
+  <div class="body">
+    <h3 id="file-info"></h3>
+    <p id="members"></p>
+    <p>個人制作の非公式スキンです。生成AIを使用しています。ご利用の際は、同梱の CREDITS.txt と各キャラクターの<button class="text" data-open="terms">利用条件</button>を必ず確認してください。</p>
+    <div id="notice"></div>
+    <button id="download-now"><svg class="ico"><use href="#download"/></svg>ダウンロード</button>
+  </div>
+</dialog>
+<template id="picture">
+  <svg class="portrait" aria-hidden="true">
+    <image width="256" height="512"/><use href="#Uniform"/><use href="#Head"/>
+    <image width="256" height="128"/><image width="256" height="128"/>
+    <image width="128" height="128"/><image width="256" height="256"/>
+  </svg>
+</template>
+<template id="item">
+  <div class="card">
+    <button class="preview" aria-pressed="false">
+      <span class="number"></span><span class="art"></span><span class="name"></span>
+    </button>
+    <label class="pick"><input type="checkbox" checked><svg class="ico"><use href="#check"/></svg></label>
+  </div>
+</template>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+@@ZIP@@
+@@APP@@
+</script>
+</body>
+</html>
