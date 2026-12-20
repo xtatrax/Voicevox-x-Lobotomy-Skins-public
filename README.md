@@ -4,7 +4,7 @@
 
 VOICEVOX に登場するキャラクター21名をモチーフにした、**個人制作・無償・非営利の非公式スキン**です。目のハイライトを控えめにした版です。髪と顔の透過PNGを収録しています。音声、ゲーム本体、BaseMod本体、衣装は含みません。
 
-**[プレビューページ](index.html)　·　[21名の一覧画像](preview.svg)　·　[キャラクター別の利用条件とクレジット](TERMS.md)**
+**[プレビューページ](https://xtatrax.github.io/Voicevox-x-Lobotomy-Skins-public/)　·　[21名の一覧画像](preview.svg)　·　[キャラクター別の利用条件とクレジット](TERMS.md)**
 
 [櫻歌ミコ](https://miko35.info/guidelines.html)の素材を利用する方は、必ず公式キャラクター利用ガイドラインを遵守してください。[満別花丸](https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule)の使用時は「満別花丸」と分かるクレジットが必要です。
 
